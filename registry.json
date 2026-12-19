@@ -10,13 +10,8 @@
       "description": "Unfolded Circle Integration for Broadlink Devices",
       "author": "Jack Powell",
       "repository": "https://github.com/JackJPowell/uc-intg-broadlink",
-      "categories": [
-        "home-automation",
-        "remote"
-      ],
-      "features": [
-        "remote"
-      ],
+      "categories": ["home-automation", "remote"],
+      "features": ["remote"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -29,12 +24,8 @@
       "description": "JVC Projector Integration for Unfolded Circle Remotes",
       "author": "Jack Powell",
       "repository": "https://github.com/JackJPowell/uc-intg-jvc",
-      "categories": [
-        "projector"
-      ],
-      "features": [
-        "media_player"
-      ],
+      "categories": ["projector"],
+      "features": ["media_player"],
       "icon": "tv",
       "official": false,
       "custom": true,
@@ -48,12 +39,8 @@
       "description": "Demo Integration for Unfolded Circle Remotes",
       "author": "Jack Powell",
       "repository": "https://github.com/JackJPowell/uc-intg-demo",
-      "categories": [
-        "home-automation"
-      ],
-      "features": [
-        "media_player"
-      ],
+      "categories": ["home-automation"],
+      "features": ["media_player"],
       "icon": "tv",
       "official": false,
       "custom": true,
@@ -66,15 +53,8 @@
       "description": "Lutron Integration for Unfolded Circle Remotes",
       "author": "Jack Powell",
       "repository": "https://github.com/JackJPowell/uc-intg-lutron",
-      "categories": [
-        "lighting",
-        "home-automation"
-      ],
-      "features": [
-        "light",
-        "switch",
-        "cover"
-      ],
+      "categories": ["lighting", "home-automation"],
+      "features": ["light", "switch", "cover"],
       "icon": "lightbulb",
       "official": false,
       "custom": true,
@@ -88,13 +68,8 @@
       "description": "Unfolded Circle Remote Integration for Plex",
       "author": "Jack Powell",
       "repository": "https://github.com/JackJPowell/uc-intg-plex",
-      "categories": [
-        "media-player",
-        "streaming"
-      ],
-      "features": [
-        "media_player"
-      ],
+      "categories": ["media-player", "streaming"],
+      "features": ["media_player"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -107,13 +82,8 @@
       "description": "Hunter Douglas Powerview Integration for Unfolded Circle Remotes",
       "author": "Jack Powell",
       "repository": "https://github.com/JackJPowell/uc-intg-powerview",
-      "categories": [
-        "home-automation",
-        "cover"
-      ],
-      "features": [
-        "cover"
-      ],
+      "categories": ["home-automation", "cover"],
+      "features": ["cover"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -125,13 +95,8 @@
       "description": "PlayStation Network Integration for the Unfolded Circle line of remotes",
       "author": "Jack Powell",
       "repository": "https://github.com/JackJPowell/uc-intg-psn",
-      "categories": [
-        "gaming"
-      ],
-      "features": [
-        "media_player",
-        "remote"
-      ],
+      "categories": ["gaming"],
+      "features": ["media_player", "remote"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -144,14 +109,8 @@
       "description": "Samsung TV integration for Unfolded Circle Remotes",
       "author": "Jack Powell",
       "repository": "https://github.com/JackJPowell/uc-intg-samsungtv",
-      "categories": [
-        "media-player",
-        "tv"
-      ],
-      "features": [
-        "media_player",
-        "remote"
-      ],
+      "categories": ["media-player", "tv"],
+      "features": ["media_player", "remote"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -164,12 +123,8 @@
       "description": "Yamaha AVR integration for Unfolded Circle Remotes",
       "author": "Jack Powell",
       "repository": "https://github.com/JackJPowell/uc-intg-yamaha-avr",
-      "categories": [
-        "av-receiver"
-      ],
-      "features": [
-        "media_player"
-      ],
+      "categories": ["av-receiver"],
+      "features": ["media_player"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -182,17 +137,8 @@
       "description": "Zwave integration for Remote Two/3",
       "author": "Jack Powell",
       "repository": "https://github.com/JackJPowell/uc-intg-zwave",
-      "categories": [
-        "home-automation",
-        "lighting",
-        "cover"
-      ],
-      "features": [
-        "light",
-        "switch",
-        "cover",
-        "sensor"
-      ],
+      "categories": ["home-automation", "lighting", "cover"],
+      "features": ["light", "switch", "cover", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -205,13 +151,8 @@
       "description": "Channels integration for Remote Two/3",
       "author": "Jack Powell",
       "repository": "https://github.com/JackJPowell/uc-intg-channels",
-      "categories": [
-        "media-player",
-        "streaming"
-      ],
-      "features": [
-        "media_player"
-      ],
+      "categories": ["media-player", "streaming"],
+      "features": ["media_player"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -224,13 +165,8 @@
       "description": "Music Assistant integration for Remote Two/3",
       "author": "Jack Powell",
       "repository": "https://github.com/JackJPowell/uc-intg-musicassistant",
-      "categories": [
-        "media-player",
-        "streaming"
-      ],
-      "features": [
-        "media_player"
-      ],
+      "categories": ["media-player", "streaming"],
+      "features": ["media_player"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -242,10 +178,7 @@
       "description": "Integration Manager for Unfolded Circle Remotes",
       "author": "Jack Powell",
       "repository": "https://github.com/JackJPowell/uc-intg-manager",
-      "categories": [
-        "home-automation",
-        "utility"
-      ],
+      "categories": ["home-automation", "utility"],
       "features": [],
       "official": false,
       "custom": true,
@@ -263,17 +196,8 @@
       "description": "Control Daikin air conditioners and individual zones from your Unfolded Circle Remote",
       "author": "Jack Powell",
       "repository": "https://github.com/JackJPowell/uc-intg-daikin",
-      "categories": [
-        "climate",
-        "home-automation"
-      ],
-      "features": [
-        "climate",
-        "select",
-        "switch",
-        "sensor",
-        "number"
-      ],
+      "categories": ["climate", "home-automation"],
+      "features": ["climate", "select", "switch", "sensor", "number"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -285,12 +209,8 @@
       "description": "Anthem AV Receiver integration",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-anthemav",
-      "categories": [
-        "av-receiver"
-      ],
-      "features": [
-        "media_player"
-      ],
+      "categories": ["av-receiver"],
+      "features": ["media_player"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -303,12 +223,8 @@
       "description": "CCTV camera integration",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-cctv",
-      "categories": [
-        "security"
-      ],
-      "features": [
-        "select"
-      ],
+      "categories": ["security"],
+      "features": ["select"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -321,13 +237,8 @@
       "description": "Emby media server integration",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-emby",
-      "categories": [
-        "media-player",
-        "streaming"
-      ],
-      "features": [
-        "media_player"
-      ],
+      "categories": ["media-player", "streaming"],
+      "features": ["media_player"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -340,14 +251,8 @@
       "description": "HDFury video processor integration",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-hdfury",
-      "categories": [
-        "video-processor"
-      ],
-      "features": [
-        "remote",
-        "sensor",
-        "select"
-      ],
+      "categories": ["video-processor"],
+      "features": ["remote", "sensor", "select"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -360,13 +265,8 @@
       "description": "Denon HEOS multi-room audio integration",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-heos",
-      "categories": [
-        "media-player",
-        "audio"
-      ],
-      "features": [
-        "media_player"
-      ],
+      "categories": ["media-player", "audio"],
+      "features": ["media_player"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -379,16 +279,8 @@
       "description": "Horizon TV box integration",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-horizon",
-      "categories": [
-        "media-player",
-        "tv"
-      ],
-      "features": [
-        "media_player",
-        "remote",
-        "sensor",
-        "select"
-      ],
+      "categories": ["media-player", "tv"],
+      "features": ["media_player", "remote", "sensor", "select"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -401,14 +293,8 @@
       "description": "HTPC System Monitor & Controls Integration",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-htpc",
-      "categories": [
-        "media-player"
-      ],
-      "features": [
-        "media_player",
-        "sensor",
-        "remote"
-      ],
+      "categories": ["media-player"],
+      "features": ["media_player", "sensor", "remote"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -421,13 +307,8 @@
       "description": "Logitech Media Server (Squeezebox) integration",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-lmserver",
-      "categories": [
-        "media-player",
-        "audio"
-      ],
-      "features": [
-        "media_player"
-      ],
+      "categories": ["media-player", "audio"],
+      "features": ["media_player"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -440,13 +321,8 @@
       "description": "An Unfolded Circle Integration for Yamaha Music Cast",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-musiccast",
-      "categories": [
-        "media-player",
-        "audio"
-      ],
-      "features": [
-        "media_player"
-      ],
+      "categories": ["media-player", "audio"],
+      "features": ["media_player"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -459,13 +335,8 @@
       "description": "A Naim Audio Media Player and Remote Integration",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-naim",
-      "categories": [
-        "media-player",
-        "audio"
-      ],
-      "features": [
-        "media_player"
-      ],
+      "categories": ["media-player", "audio"],
+      "features": ["media_player"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -478,12 +349,8 @@
       "description": "NZB download info integration",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-nzbinfo",
-      "categories": [
-        "utility"
-      ],
-      "features": [
-        "sensor"
-      ],
+      "categories": ["utility"],
+      "features": ["sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -496,13 +363,8 @@
       "description": "R_volution projector screen integration",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-rvolution",
-      "categories": [
-        "projector",
-        "cover"
-      ],
-      "features": [
-        "cover"
-      ],
+      "categories": ["projector", "cover"],
+      "features": ["cover"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -514,14 +376,8 @@
       "description": "Sky Q TV box integration",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-skyq",
-      "categories": [
-        "media-player",
-        "tv"
-      ],
-      "features": [
-        "media_player",
-        "remote"
-      ],
+      "categories": ["media-player", "tv"],
+      "features": ["media_player", "remote"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -534,14 +390,8 @@
       "description": "Sky Stream TV box integration",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-sky-stream",
-      "categories": [
-        "media-player",
-        "tv"
-      ],
-      "features": [
-        "media_player",
-        "remote"
-      ],
+      "categories": ["media-player", "tv"],
+      "features": ["media_player", "remote"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -553,15 +403,8 @@
       "description": "Samsung SmartThings integration",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-smartthings",
-      "categories": [
-        "home-automation"
-      ],
-      "features": [
-        "light",
-        "switch",
-        "sensor",
-        "button"
-      ],
+      "categories": ["home-automation"],
+      "features": ["light", "switch", "sensor", "button"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -574,13 +417,8 @@
       "description": "Spotify music streaming integration",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-spotify",
-      "categories": [
-        "media-player",
-        "streaming"
-      ],
-      "features": [
-        "media_player"
-      ],
+      "categories": ["media-player", "streaming"],
+      "features": ["media_player"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -593,12 +431,8 @@
       "description": "Synology NAS system integration",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-synology-system",
-      "categories": [
-        "utility"
-      ],
-      "features": [
-        "sensor"
-      ],
+      "categories": ["utility"],
+      "features": ["sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -611,12 +445,8 @@
       "description": "Weather information integration",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-weather",
-      "categories": [
-        "utility"
-      ],
-      "features": [
-        "sensor"
-      ],
+      "categories": ["utility"],
+      "features": ["sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -629,15 +459,8 @@
       "description": "WiiM audio streamer integration",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-wiim",
-      "categories": [
-        "media-player",
-        "audio",
-        "remote",
-        "sensor"
-      ],
-      "features": [
-        "media_player"
-      ],
+      "categories": ["media-player", "audio", "remote", "sensor"],
+      "features": ["media_player"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -650,14 +473,8 @@
       "description": "Xbox console integration",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-xbox",
-      "categories": [
-        "gaming"
-      ],
-      "features": [
-        "media_player",
-        "remote",
-        "sensor"
-      ],
+      "categories": ["gaming"],
+      "features": ["media_player", "remote", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -670,12 +487,8 @@
       "description": "Integration for NAD A/V receivers and amplifiers",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-nadav",
-      "categories": [
-        "av-receiver"
-      ],
-      "features": [
-        "media_player"
-      ],
+      "categories": ["av-receiver"],
+      "features": ["media_player"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -687,12 +500,8 @@
       "description": "Integration for Amazon Fire devices",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-firetv",
-      "categories": [
-        "media-player"
-      ],
-      "features": [
-        "media_player"
-      ],
+      "categories": ["media-player"],
+      "features": ["media_player"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -705,13 +514,8 @@
       "description": "Cambridge Audio device integration",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-cambridge-audio",
-      "categories": [
-        "media_player",
-        "remote"
-      ],
-      "features": [
-        "media_player"
-      ],
+      "categories": ["media_player", "remote"],
+      "features": ["media_player"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -724,12 +528,8 @@
       "description": "Jellyfin Server Integration",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-jellyfin",
-      "categories": [
-        "media-player"
-      ],
-      "features": [
-        "media_player"
-      ],
+      "categories": ["media-player"],
+      "features": ["media_player"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -742,14 +542,8 @@
       "description": "Integration for Panasonic Viera TVs",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-panasonicviera",
-      "categories": [
-        "media-player",
-        "tv"
-      ],
-      "features": [
-        "media_player",
-        "remote"
-      ],
+      "categories": ["media-player", "tv"],
+      "features": ["media_player", "remote"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -761,12 +555,8 @@
       "description": "Integration for Arcam FMJ Devices",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-arcam",
-      "categories": [
-        "media-player"
-      ],
-      "features": [
-        "media_player"
-      ],
+      "categories": ["media-player"],
+      "features": ["media_player"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -778,15 +568,8 @@
       "description": "Integration for Monoprice HTP-1 AV Processor",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-monoprice-htp1",
-      "categories": [
-        "media-player",
-        "remote"
-      ],
-      "features": [
-        "media_player",
-        "remote",
-        "sensor"
-      ],
+      "categories": ["media-player", "remote"],
+      "features": ["media_player", "remote", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -798,16 +581,8 @@
       "description": "Control and Monitor 3D printers via OctoPrint",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-octoprint",
-      "categories": [
-        "media-player",
-        "remote",
-        "sensor"
-      ],
-      "features": [
-        "media_player",
-        "remote",
-        "sensor"
-      ],
+      "categories": ["media-player", "remote", "sensor"],
+      "features": ["media_player", "remote", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -819,14 +594,8 @@
       "description": "Control Eversolo devices",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-eversolo",
-      "categories": [
-        "media-player",
-        "button"
-      ],
-      "features": [
-        "media_player",
-        "button"
-      ],
+      "categories": ["media-player", "button"],
+      "features": ["media_player", "button"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -838,15 +607,8 @@
       "description": "Control Bluesound devices",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-bluesound",
-      "categories": [
-        "media-player",
-        "remote"
-      ],
-      "features": [
-        "media_player",
-        "remote",
-        "sensor"
-      ],
+      "categories": ["media-player", "remote"],
+      "features": ["media_player", "remote", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -858,15 +620,8 @@
       "description": "Control JBL MA Reciver devices",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-jblav",
-      "categories": [
-        "media-player",
-        "remote"
-      ],
-      "features": [
-        "media_player",
-        "remote",
-        "sensor"
-      ],
+      "categories": ["media-player", "remote"],
+      "features": ["media_player", "remote", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -878,16 +633,8 @@
       "description": "Control Ubiquiti UniFi Network and Protect Devices",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-unifi",
-      "categories": [
-        "media-player",
-        "remote",
-        "security"
-      ],
-      "features": [
-        "media_player",
-        "remote",
-        "sensor"
-      ],
+      "categories": ["media-player", "remote", "security"],
+      "features": ["media_player", "remote", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -899,13 +646,8 @@
       "description": "eero Network Devices",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-eero",
-      "categories": [
-        "utility"
-      ],
-      "features": [
-        "button",
-        "sensor"
-      ],
+      "categories": ["utility"],
+      "features": ["button", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -917,16 +659,8 @@
       "description": "Control Hisense VIDAA Smart TVs",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-vidaa",
-      "categories": [
-        "media-player",
-        "remote"
-      ],
-      "features": [
-        "media_player",
-        "remote",
-        "sensor",
-        "select"
-      ],
+      "categories": ["media-player", "remote"],
+      "features": ["media_player", "remote", "sensor", "select"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -938,15 +672,8 @@
       "description": "Control your Whisker Litter Robot Devices",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-whisker",
-      "categories": [
-        "sensor",
-        "remote"
-      ],
-      "features": [
-        "remote",
-        "sensor",
-        "select"
-      ],
+      "categories": ["sensor", "remote"],
+      "features": ["remote", "sensor", "select"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -958,15 +685,8 @@
       "description": "Control your network-connected Epson projectors via PJLink protocol",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-epson",
-      "categories": [
-        "media-player",
-        "remote",
-        "projector"
-      ],
-      "features": [
-        "media_player",
-        "remote"
-      ],
+      "categories": ["media-player", "remote", "projector"],
+      "features": ["media_player", "remote"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -979,14 +699,8 @@
       "description": "Integration for KNX Devices and Bridges",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-knx",
-      "categories": [
-        "home-automation"
-      ],
-      "features": [
-        "sensor",
-        "remote",
-        "cover"
-      ],
+      "categories": ["home-automation"],
+      "features": ["sensor", "remote", "cover"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -998,12 +712,8 @@
       "description": "Integration for BEQ Custom Calibration Files",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-ezbeq",
-      "categories": [
-        "media-player"
-      ],
-      "features": [
-        "media_player"
-      ],
+      "categories": ["media-player"],
+      "features": ["media_player"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1015,15 +725,8 @@
       "description": "Integration for Bose Music soundbars and speakers",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-bose",
-      "categories": [
-        "media-player",
-        "Audio"
-      ],
-      "features": [
-        "media_player",
-        "remote",
-        "sensor"
-      ],
+      "categories": ["media-player", "Audio"],
+      "features": ["media_player", "remote", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1035,15 +738,8 @@
       "description": "Integration for Bose Soundtouch soundbars and speakers",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-soundtouch",
-      "categories": [
-        "media-player",
-        "Audio"
-      ],
-      "features": [
-        "media_player",
-        "remote",
-        "sensor"
-      ],
+      "categories": ["media-player", "Audio"],
+      "features": ["media_player", "remote", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1055,15 +751,8 @@
       "description": "Integration for JBL soundbars and speakers",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-jbl-one",
-      "categories": [
-        "media-player",
-        "Audio"
-      ],
-      "features": [
-        "media_player",
-        "remote",
-        "sensor"
-      ],
+      "categories": ["media-player", "Audio"],
+      "features": ["media_player", "remote", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1075,15 +764,8 @@
       "description": "Integration for Motion Blinds Devices",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-motion-blinds",
-      "categories": [
-        "media-player",
-        "Remote"
-      ],
-      "features": [
-        "media_player",
-        "remote",
-        "sensor"
-      ],
+      "categories": ["media-player", "Remote"],
+      "features": ["media_player", "remote", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1095,15 +777,8 @@
       "description": "Integration for Yolink Devices",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-yolink",
-      "categories": [
-        "media-player",
-        "Remote"
-      ],
-      "features": [
-        "media_player",
-        "remote",
-        "sensor"
-      ],
+      "categories": ["media-player", "Remote"],
+      "features": ["media_player", "remote", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1115,15 +790,8 @@
       "description": "Integration for Schlage Devices",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-schlage",
-      "categories": [
-        "media-player",
-        "Remote"
-      ],
-      "features": [
-        "media_player",
-        "remote",
-        "sensor"
-      ],
+      "categories": ["media-player", "Remote"],
+      "features": ["media_player", "remote", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1135,15 +803,8 @@
       "description": "Integration for Rheem econet Devices",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-econet",
-      "categories": [
-        "media-player",
-        "Remote"
-      ],
-      "features": [
-        "media_player",
-        "remote",
-        "sensor"
-      ],
+      "categories": ["media-player", "Remote"],
+      "features": ["media_player", "remote", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1155,15 +816,8 @@
       "description": "Integration for Rainbird Devices",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-rainbird",
-      "categories": [
-        "media-player",
-        "Remote"
-      ],
-      "features": [
-        "media_player",
-        "remote",
-        "sensor"
-      ],
+      "categories": ["media-player", "Remote"],
+      "features": ["media_player", "remote", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1175,15 +829,8 @@
       "description": "Integration for Shelly Devices",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-shelly",
-      "categories": [
-        "media-player",
-        "Remote"
-      ],
-      "features": [
-        "media_player",
-        "remote",
-        "sensor"
-      ],
+      "categories": ["media-player", "Remote"],
+      "features": ["media_player", "remote", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1195,15 +842,8 @@
       "description": "Integration for ecobee Devices",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-ecobee",
-      "categories": [
-        "media-player",
-        "Remote"
-      ],
-      "features": [
-        "media_player",
-        "remote",
-        "sensor"
-      ],
+      "categories": ["media-player", "Remote"],
+      "features": ["media_player", "remote", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1215,15 +855,8 @@
       "description": "Integration for KEF Network Connected Speakers",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-kef-speakers",
-      "categories": [
-        "media-player",
-        "Remote"
-      ],
-      "features": [
-        "media_player",
-        "remote",
-        "sensor"
-      ],
+      "categories": ["media-player", "Remote"],
+      "features": ["media_player", "remote", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1235,15 +868,8 @@
       "description": "Worldwide sports: Games, Scores, Data, Live stats",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-sports",
-      "categories": [
-        "media-player",
-        "sensor"
-      ],
-      "features": [
-        "media_player",
-        "select",
-        "sensor"
-      ],
+      "categories": ["media-player", "sensor"],
+      "features": ["media_player", "select", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1255,14 +881,8 @@
       "description": "Custom integration to control your Bond smart bridge via Unfolded Circle Remote",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-bond",
-      "categories": [
-        "home-automation"
-      ],
-      "features": [
-        "light",
-        "switch",
-        "cover"
-      ],
+      "categories": ["home-automation"],
+      "features": ["light", "switch", "cover"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1275,12 +895,8 @@
       "description": "Emotiva processor/amplifier integration",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-emotiva",
-      "categories": [
-        "av-receiver"
-      ],
-      "features": [
-        "media_player"
-      ],
+      "categories": ["av-receiver"],
+      "features": ["media_player"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1293,13 +909,8 @@
       "description": "Govee Smart Device Integration",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-govee",
-      "categories": [
-        "home-automation"
-      ],
-      "features": [
-        "light",
-        "switch"
-      ],
+      "categories": ["home-automation"],
+      "features": ["light", "switch"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1312,12 +923,8 @@
       "description": "MadVR video processor integration",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-madvr",
-      "categories": [
-        "video-processor"
-      ],
-      "features": [
-        "switch"
-      ],
+      "categories": ["video-processor"],
+      "features": ["switch"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1330,13 +937,8 @@
       "description": "Integration for Nanoleaf lights",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-nanoleaf",
-      "categories": [
-        "lighting"
-      ],
-      "features": [
-        "lighting",
-        "sensor"
-      ],
+      "categories": ["lighting"],
+      "features": ["lighting", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1349,12 +951,8 @@
       "description": "Integration for NASA data feeds",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-nasa",
-      "categories": [
-        "utility"
-      ],
-      "features": [
-        "media_player"
-      ],
+      "categories": ["utility"],
+      "features": ["media_player"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1367,12 +965,8 @@
       "description": "Steam gaming platform integration",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-steam",
-      "categories": [
-        "gaming"
-      ],
-      "features": [
-        "sensor"
-      ],
+      "categories": ["gaming"],
+      "features": ["sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1385,12 +979,8 @@
       "description": "VLC Media Player Integration",
       "author": "Meir Miyara",
       "repository": "https://github.com/mase1981/uc-intg-vlcmedia",
-      "categories": [
-        "media-player"
-      ],
-      "features": [
-        "media_player"
-      ],
+      "categories": ["media-player"],
+      "features": ["media_player"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1403,15 +993,8 @@
       "description": "Unfolded Circle Integration for StormAudio devices",
       "author": "Tino Goratsch",
       "repository": "https://github.com/tinogo/uc-intg-stormaudio",
-      "categories": [
-        "av-receiver"
-      ],
-      "features": [
-        "media_player",
-        "remote",
-        "select",
-        "sensor"
-      ],
+      "categories": ["av-receiver"],
+      "features": ["media_player", "remote", "select", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1423,15 +1006,8 @@
       "description": "Unfolded Circle Integration for AWOL Valerion projectors",
       "author": "Tino Goratsch",
       "repository": "https://github.com/tinogo/uc-intg-awol-valerion",
-      "categories": [
-        "projector"
-      ],
-      "features": [
-        "media_player",
-        "remote",
-        "select",
-        "sensor"
-      ],
+      "categories": ["projector"],
+      "features": ["media_player", "remote", "select", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1443,14 +1019,8 @@
       "description": "Lyngdorf processor/amplifier integration",
       "author": "jsoutter",
       "repository": "https://github.com/jsoutter/uc-intg-lyngdorf",
-      "categories": [
-        "av-receiver"
-      ],
-      "features": [
-        "media_player",
-        "remote",
-        "sensor"
-      ],
+      "categories": ["av-receiver"],
+      "features": ["media_player", "remote", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1462,13 +1032,8 @@
       "description": "Kodi integration for Unfolded Circle Remotes",
       "author": "albaintor",
       "repository": "https://github.com/albaintor/integration-kodi",
-      "categories": [
-        "media-player"
-      ],
-      "features": [
-        "media_player",
-        "remote"
-      ],
+      "categories": ["media-player"],
+      "features": ["media_player", "remote"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -1480,14 +1045,8 @@
       "description": "LG TV integration for Unfolded Circle Remotes",
       "author": "albaintor",
       "repository": "https://github.com/albaintor/integration-lgtv",
-      "categories": [
-        "media-player",
-        "tv"
-      ],
-      "features": [
-        "media_player",
-        "remote"
-      ],
+      "categories": ["media-player", "tv"],
+      "features": ["media_player", "remote"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -1499,12 +1058,8 @@
       "description": "MPC-HC integration for Unfolded Circle Remotes",
       "author": "albaintor",
       "repository": "https://github.com/albaintor/integration-mpchc",
-      "categories": [
-        "media-player"
-      ],
-      "features": [
-        "media_player"
-      ],
+      "categories": ["media-player"],
+      "features": ["media_player"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -1516,14 +1071,8 @@
       "description": "Integration for Orange TV",
       "author": "albaintor",
       "repository": "https://github.com/albaintor/integration-orangetv",
-      "categories": [
-        "media-player",
-        "tv"
-      ],
-      "features": [
-        "media_player",
-        "remote"
-      ],
+      "categories": ["media-player", "tv"],
+      "features": ["media_player", "remote"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -1535,12 +1084,8 @@
       "description": "Sony AV receiver integration",
       "author": "albaintor",
       "repository": "https://github.com/albaintor/integration-sonyavr",
-      "categories": [
-        "av-receiver"
-      ],
-      "features": [
-        "media_player"
-      ],
+      "categories": ["av-receiver"],
+      "features": ["media_player"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -1552,13 +1097,8 @@
       "description": "Integration for Sony Bluray players",
       "author": "albaintor",
       "repository": "https://github.com/albaintor/integration-sonybluray",
-      "categories": [
-        "media-player"
-      ],
-      "features": [
-        "media_player",
-        "remote"
-      ],
+      "categories": ["media-player"],
+      "features": ["media_player", "remote"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -1570,13 +1110,8 @@
       "description": "Zidoo media player integration",
       "author": "albaintor",
       "repository": "https://github.com/albaintor/integration-zidoo",
-      "categories": [
-        "media-player"
-      ],
-      "features": [
-        "media_player",
-        "remote"
-      ],
+      "categories": ["media-player"],
+      "features": ["media_player", "remote"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -1588,13 +1123,8 @@
       "description": "Panasonic Bluray integration for Unfolded Circle Remotes",
       "author": "albaintor",
       "repository": "https://github.com/albaintor/integration_panasonicbluray",
-      "categories": [
-        "media-player"
-      ],
-      "features": [
-        "media_player",
-        "remote"
-      ],
+      "categories": ["media-player"],
+      "features": ["media_player", "remote"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -1606,13 +1136,8 @@
       "description": "Integration for LG Soundbar devices",
       "author": "albaintor",
       "repository": "https://github.com/albaintor/integration-lgsoundbar",
-      "categories": [
-        "media-player"
-      ],
-      "features": [
-        "media_player",
-        "remote"
-      ],
+      "categories": ["media-player"],
+      "features": ["media_player", "remote"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -1624,12 +1149,8 @@
       "description": "Apple TV Siri Voice integration for Unfolded Circle Remotes",
       "author": "albaintor",
       "repository": "https://github.com/albaintor/appletv-siri",
-      "categories": [
-        "voice-assistant"
-      ],
-      "features": [
-        "voice-assistant"
-      ],
+      "categories": ["voice-assistant"],
+      "features": ["voice-assistant"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -1641,15 +1162,8 @@
       "description": "Integration for Unfolded Circle Remotes to control Sony projectors that support the ADCP protocol",
       "author": "kennymc.c",
       "repository": "https://github.com/kennymc-c/ucr-integration-sonyADCP",
-      "categories": [
-        "projector"
-      ],
-      "features": [
-        "media_player",
-        "remote",
-        "sensor",
-        "select"
-      ],
+      "categories": ["projector"],
+      "features": ["media_player", "remote", "sensor", "select"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -1661,16 +1175,8 @@
       "description": "A network multi tool integration for Unfolded Circle Remotes",
       "author": "kennymc.c",
       "repository": "https://github.com/kennymc-c/ucr2-integration-requests",
-      "categories": [
-        "utility",
-        "home-automation"
-      ],
-      "features": [
-        "media_player",
-        "remote",
-        "sensor",
-        "select"
-      ],
+      "categories": ["utility", "home-automation"],
+      "features": ["media_player", "remote", "sensor", "select"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -1682,14 +1188,8 @@
       "description": "Integration for Unfolded Circle Remotes to control Sony projectors that support the SDCP/PJ Talk protocol",
       "author": "kennymc.c",
       "repository": "https://github.com/kennymc-c/ucr2-integration-sonySDCP",
-      "categories": [
-        "projector"
-      ],
-      "features": [
-        "media_player",
-        "remote",
-        "sensor"
-      ],
+      "categories": ["projector"],
+      "features": ["media_player", "remote", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -1701,13 +1201,8 @@
       "description": "Integration for Dune-HD devices",
       "author": "petercv",
       "repository": "https://github.com/petercv/ucr2-integration-dunehd",
-      "categories": [
-        "media-player"
-      ],
-      "features": [
-        "media_player",
-        "remote"
-      ],
+      "categories": ["media-player"],
+      "features": ["media_player", "remote"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -1719,14 +1214,8 @@
       "description": "Control your TV and other devices via ADB on the Unfolded Circle remotes",
       "author": "theodicean",
       "repository": "https://github.com/henrikwidlund/unfoldedcircle-adbtv",
-      "categories": [
-        "tv",
-        "media-player"
-      ],
-      "features": [
-        "media_player",
-        "remote"
-      ],
+      "categories": ["tv", "media-player"],
+      "features": ["media_player", "remote"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1740,14 +1229,8 @@
       "description": "Integration for Electrolux Air Purifiers",
       "author": "theodicean",
       "repository": "https://github.com/henrikwidlund/unfoldedcircle-electrolux",
-      "categories": [
-        "climate"
-      ],
-      "features": [
-        "climate",
-        "select",
-        "sensor"
-      ],
+      "categories": ["climate"],
+      "features": ["climate", "select", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1761,14 +1244,8 @@
       "description": "Integration for the Oppo/Magnetar Blu-ray players",
       "author": "theodicean",
       "repository": "https://github.com/henrikwidlund/unfoldedcircle-oppo",
-      "categories": [
-        "media-player"
-      ],
-      "features": [
-        "media_player",
-        "remote",
-        "sensor"
-      ],
+      "categories": ["media-player"],
+      "features": ["media_player", "remote", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1782,12 +1259,8 @@
       "description": "Integration for monitoring the remote's resource utilization via sensors",
       "author": "theodicean",
       "repository": "https://github.com/henrikwidlund/unfoldedcircle-systemmonitor",
-      "categories": [
-        "utility"
-      ],
-      "features": [
-        "sensor"
-      ],
+      "categories": ["utility"],
+      "features": ["sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1801,12 +1274,8 @@
       "description": "Onkyo / Integra / Pioneer AVR custom integration for Unfolded Circle Remotes",
       "author": "Eddy McNut",
       "repository": "https://github.com/EddyMcNut/uc-intg-onkyo-avr",
-      "categories": [
-        "av-receiver"
-      ],
-      "features": [
-        "media_player"
-      ],
+      "categories": ["av-receiver"],
+      "features": ["media_player"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1819,14 +1288,8 @@
       "description": "Dreambox integration for Unfolded Circle Remotes",
       "author": "Dave8406",
       "repository": "https://github.com/TheNetStriker/integration-dreambox",
-      "categories": [
-        "tv",
-        "media-player"
-      ],
-      "features": [
-        "media_player",
-        "remote"
-      ],
+      "categories": ["tv", "media-player"],
+      "features": ["media_player", "remote"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -1838,13 +1301,8 @@
       "description": "Matter integration for Unfolded Circle Remotes",
       "author": "Dave8406",
       "repository": "https://github.com/TheNetStriker/integration-matter",
-      "categories": [
-        "home-automation"
-      ],
-      "features": [
-        "light",
-        "switch"
-      ],
+      "categories": ["home-automation"],
+      "features": ["light", "switch"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -1856,15 +1314,8 @@
       "description": "Hubitat integration for Unfolded Circle Remotes",
       "author": "Tommy Lapierre",
       "repository": "https://github.com/tommy-lapierre/uc-intg-hubitat",
-      "categories": [
-        "home-automation"
-      ],
-      "features": [
-        "light",
-        "switch",
-        "climate",
-        "sensor"
-      ],
+      "categories": ["home-automation"],
+      "features": ["light", "switch", "climate", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -1876,14 +1327,8 @@
       "description": "Integration for Kaleidescape devices",
       "author": "John J Carey",
       "repository": "https://github.com/johncarey70/uc-integration-kaleidescape",
-      "categories": [
-        "media-player"
-      ],
-      "features": [
-        "media_player",
-        "remote",
-        "sensor"
-      ],
+      "categories": ["media-player"],
+      "features": ["media_player", "remote", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1896,15 +1341,8 @@
       "description": "Integration for Trinnov Altitude devices",
       "author": "John J Carey",
       "repository": "https://github.com/johncarey70/uc-integration-trinnov",
-      "categories": [
-        "av-receiver"
-      ],
-      "features": [
-        "media_player",
-        "remote",
-        "sensor",
-        "select"
-      ],
+      "categories": ["av-receiver"],
+      "features": ["media_player", "remote", "sensor", "select"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1917,14 +1355,8 @@
       "description": "Integration for Lumagen Radiance Pro devices",
       "author": "John J Carey",
       "repository": "https://github.com/johncarey70/uc-integration-lumagen",
-      "categories": [
-        "video-processor"
-      ],
-      "features": [
-        "media_player",
-        "remote",
-        "sensor"
-      ],
+      "categories": ["video-processor"],
+      "features": ["media_player", "remote", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1937,17 +1369,8 @@
       "description": "Integration for monitoring and controlling Symphony VP video processors",
       "author": "joemacjr92",
       "repository": "https://github.com/joemacjr92/uc-intg-symphonyvp",
-      "categories": [
-        "video-processor"
-      ],
-      "features": [
-        "remote",
-        "sensor",
-        "select",
-        "number",
-        "button",
-        "webview"
-      ],
+      "categories": ["video-processor"],
+      "features": ["remote", "sensor", "select", "number", "button", "webview"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -1960,15 +1383,8 @@
       "description": "Integration for monitoring and controlling Tesseract VP video processors",
       "author": "joemacjr92",
       "repository": "https://github.com/joemacjr92/uc-intg-tesseract",
-      "categories": [
-        "video-processor"
-      ],
-      "features": [
-        "sensor",
-        "number",
-        "select",
-        "button"
-      ],
+      "categories": ["video-processor"],
+      "features": ["sensor", "number", "select", "button"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -1981,12 +1397,8 @@
       "description": "Integration for FYTA plant sensors",
       "author": "FYTA GmbH",
       "repository": "https://github.com/FYTA-GmbH/uc-integration-fyta",
-      "categories": [
-        "home-automation"
-      ],
-      "features": [
-        "sensor"
-      ],
+      "categories": ["home-automation"],
+      "features": ["sensor"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -1998,15 +1410,8 @@
       "description": "Integration for Sony Audio Control API compatible devices (soundbars, receivers, speakers)",
       "author": "James Smart",
       "repository": "https://github.com/James-Smart/uc-sony",
-      "categories": [
-        "media-player",
-        "av-receiver",
-        "audio"
-      ],
-      "features": [
-        "media_player",
-        "remote"
-      ],
+      "categories": ["media-player", "av-receiver", "audio"],
+      "features": ["media_player", "remote"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -2018,13 +1423,8 @@
       "description": "Integration for Onkyo audio/video receivers",
       "author": "Quirin Lippl",
       "repository": "https://github.com/quintz/onkyo-remotetwo",
-      "categories": [
-        "av-receiver"
-      ],
-      "features": [
-        "media_player",
-        "remote"
-      ],
+      "categories": ["av-receiver"],
+      "features": ["media_player", "remote"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -2036,12 +1436,8 @@
       "description": "Integration for controlling Russound MCA-88 (and other RIO-compatible) multi-zone audio systems",
       "author": "ferdaze",
       "repository": "https://github.com/ferdaze/uc-intg-russound",
-      "categories": [
-        "av-receiver"
-      ],
-      "features": [
-        "media_player"
-      ],
+      "categories": ["av-receiver"],
+      "features": ["media_player"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -2053,12 +1449,8 @@
       "description": "Integration to wake and put your PlayStation (PS4 or PS5) into standby",
       "author": "Sean Takats",
       "repository": "https://github.com/stakats/uc-intg-ps5-power",
-      "categories": [
-        "media-player"
-      ],
-      "features": [
-        "media_player"
-      ],
+      "categories": ["media-player"],
+      "features": ["media_player"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -2070,14 +1462,8 @@
       "description": "Integration to control your TP-Link Tapo smart bulbs, light strips, and plugs",
       "author": "Ashley Finney",
       "repository": "https://github.com/AshleyFinney/uc-intg-tapo",
-      "categories": [
-        "home-automation"
-      ],
-      "features": [
-        "switch",
-        "lighting",
-        "sensor"
-      ],
+      "categories": ["home-automation"],
+      "features": ["switch", "lighting", "sensor"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -2090,12 +1476,8 @@
       "description": "Integration for Wi-Fi Dyson air purifiers, fans, heaters and humidifiers",
       "author": "SBR Labs",
       "repository": "https://github.com/sbr-labs/dyson-uc",
-      "categories": [
-        "home-automation"
-      ],
-      "features": [
-        "climate"
-      ],
+      "categories": ["home-automation"],
+      "features": ["climate"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -2107,16 +1489,8 @@
       "description": "Integration for BluOS streaming players (Bluesound, NAD, and DALI devices)",
       "author": "bjekel",
       "repository": "https://github.com/bjekel/uc-integration-bluos",
-      "categories": [
-        "media-player",
-        "streaming",
-        "av-receiver",
-        "audio"
-      ],
-      "features": [
-        "media_player",
-        "remote"
-      ],
+      "categories": ["media-player", "streaming", "av-receiver", "audio"],
+      "features": ["media_player", "remote"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -2128,12 +1502,8 @@
       "description": "Control Rollease Acmeda Pulse Hub v2 motorised blinds directly over the local network",
       "author": "dgaust",
       "repository": "https://github.com/dgaust/uc-acmeda-pulse",
-      "categories": [
-        "home-automation"
-      ],
-      "features": [
-        "cover"
-      ],
+      "categories": ["home-automation"],
+      "features": ["cover"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -2145,13 +1515,8 @@
       "description": "UC Dashboard Integration for Unfolded Circle Remotes",
       "author": "jstnjx",
       "repository": "https://github.com/jstnjx/uc-dashboard",
-      "categories": [
-        "home-automation",
-        "utility"
-      ],
-      "features": [
-        ""
-      ],
+      "categories": ["home-automation", "utility"],
+      "features": [""],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -2163,13 +1528,8 @@
       "description": "Remote Sync Integration for Unfolded Circle Remotes",
       "author": "jstnjx",
       "repository": "https://github.com/jstnjx/uc-remote-sync",
-      "categories": [
-        "home-automation",
-        "utility"
-      ],
-      "features": [
-        ""
-      ],
+      "categories": ["home-automation", "utility"],
+      "features": [""],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -2181,14 +1541,8 @@
       "description": "Build local automations",
       "author": "jstnjx",
       "repository": "https://github.com/jstnjx/uc-advanced-automations",
-      "categories": [
-        "home-automation",
-        "utility",
-        "remote"
-      ],
-      "features": [
-        "remote"
-      ],
+      "categories": ["home-automation", "utility", "remote"],
+      "features": ["remote"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -2200,14 +1554,8 @@
       "description": "Apple TV keyboard input using media player search as workaround",
       "author": "jstnjx",
       "repository": "https://github.com/jstnjx/uc-intg-appletv-keyboard",
-      "categories": [
-        "home-automation",
-        "utility",
-        "remote"
-      ],
-      "features": [
-        ""
-      ],
+      "categories": ["home-automation", "utility", "remote"],
+      "features": [""],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -2219,12 +1567,8 @@
       "description": "Custom select integration for Unfolded Circle Remotes",
       "author": "jstnjx",
       "repository": "https://github.com/jstnjx/uc-intg-custom-select",
-      "categories": [
-        "utility"
-      ],
-      "features": [
-        "select"
-      ],
+      "categories": ["utility"],
+      "features": ["select"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -2236,12 +1580,8 @@
       "description": "Display video streams on the remote using Web Views",
       "author": "jstnjx",
       "repository": "https://github.com/jstnjx/uc-intg-stream-view",
-      "categories": [
-        "utility"
-      ],
-      "features": [
-        "webview"
-      ],
+      "categories": ["utility"],
+      "features": ["webview"],
       "official": false,
       "custom": true,
       "supports_backup": false,
@@ -2253,9 +1593,7 @@
       "description": "Links the remote to Pegasus Hub, which runs integrations on a NAS or server so they don't use install slots or battery",
       "author": "Sat32blk",
       "repository": "https://github.com/Sat32blk/Pegasus",
-      "categories": [
-        "utility"
-      ],
+      "categories": ["utility"],
       "features": [],
       "official": false,
       "custom": true,
@@ -2269,13 +1607,8 @@
       "description": "Remote-3 focused Music Assistant controller with browsing, search, queue, radio, favorites and playback controls",
       "author": "Oliver Berndt",
       "repository": "https://github.com/daCream87/uc-deezer-play",
-      "categories": [
-        "media-player"
-      ],
-      "features": [
-        "media_player",
-        "remote"
-      ],
+      "categories": ["media-player"],
+      "features": ["media_player", "remote"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -2287,13 +1620,8 @@
       "description": "Direct local-network control for Philips Hue Play HDMI Sync Box",
       "author": "Oliver Berndt",
       "repository": "https://github.com/daCream87/uc-hue-sync-box",
-      "categories": [
-        "lighting",
-        "home-automation"
-      ],
-      "features": [
-        "remote"
-      ],
+      "categories": ["lighting", "home-automation"],
+      "features": ["remote"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -2305,13 +1633,8 @@
       "description": "Direct local-network control for Philips Titan OS televisions using JointSpace API 6",
       "author": "Oliver Berndt",
       "repository": "https://github.com/daCream87/uc-philips-titanos",
-      "categories": [
-        "tv",
-        "media-player"
-      ],
-      "features": [
-        "remote"
-      ],
+      "categories": ["tv", "media-player"],
+      "features": ["remote"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -2341,18 +1664,8 @@
       "description": "Page editor, smart controls and settings for the remote itself",
       "author": "Sat32blk",
       "repository": "https://github.com/Sat32blk/uc-remote-self-control",
-      "categories": [
-        "utility",
-        "remote"
-      ],
-      "features": [
-        "media_player",
-        "light",
-        "switch",
-        "select",
-        "sensor",
-        "button"
-      ],
+      "categories": ["utility", "remote"],
+      "features": ["media_player", "light", "switch", "select", "sensor", "button"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -2383,18 +1696,13 @@
       "driver_id": "appletv_rs",
       "asset_pattern": "-aarch64\\.tar\\.gz$"
     },
-    {
+        {
       "id": "uc-intg-denonmarantz-rs",
       "name": "Denon and Marantz with HEOS",
       "description": "Denon and Marantz integration with HEOS support",
       "author": "theodicean",
       "repository": "https://github.com/henrikwidlund/uc-intg-denonmarantz",
-      "categories": [
-        "media-player",
-        "streaming",
-        "av-receiver",
-        "audio"
-      ],
+      "categories": ["media-player", "streaming", "av-receiver", "audio"],
       "features": [
         "media_player",
         "remote",
@@ -2416,16 +1724,8 @@
       "description": "Controls the network attached AVP.",
       "author": "Ivor M",
       "repository": "https://github.com/fattykidd/uc-intg-hyperion",
-      "categories": [
-        "av-receiver"
-      ],
-      "features": [
-        "media_player",
-        "switch",
-        "select",
-        "sensor",
-        "button"
-      ],
+      "categories": ["av-receiver"],
+      "features": ["media_player", "switch", "select", "sensor", "button"],
       "official": false,
       "custom": true,
       "driver_id": "uc-intg-hyperion"
@@ -2436,9 +1736,7 @@
       "description": "Integration for the Home Assistant smart home platform",
       "author": "Unfolded Circle",
       "repository": "https://github.com/unfoldedcircle/integration-home-assistant",
-      "categories": [
-        "home-automation"
-      ],
+      "categories": ["home-automation"],
       "features": [
         "media_player",
         "light",
@@ -2457,12 +1755,8 @@
       "description": "Integration for Denon and Marantz AV Receivers",
       "author": "Unfolded Circle",
       "repository": "https://github.com/unfoldedcircle/integration-denonavr",
-      "categories": [
-        "av-receiver"
-      ],
-      "features": [
-        "media_player"
-      ],
+      "categories": ["av-receiver"],
+      "features": ["media_player"],
       "official": true,
       "custom": false,
       "supports_backup": false
@@ -2473,14 +1767,8 @@
       "description": "Integration for Android TV devices",
       "author": "Unfolded Circle",
       "repository": "https://github.com/unfoldedcircle/integration-androidtv",
-      "categories": [
-        "media-player",
-        "streaming"
-      ],
-      "features": [
-        "media_player",
-        "remote"
-      ],
+      "categories": ["media-player", "streaming"],
+      "features": ["media_player", "remote"],
       "official": true,
       "custom": false,
       "supports_backup": false
@@ -2491,14 +1779,8 @@
       "description": "Integration for Apple TV devices",
       "author": "Unfolded Circle",
       "repository": "https://github.com/unfoldedcircle/integration-appletv",
-      "categories": [
-        "media-player",
-        "streaming"
-      ],
-      "features": [
-        "media_player",
-        "remote"
-      ],
+      "categories": ["media-player", "streaming"],
+      "features": ["media_player", "remote"],
       "official": true,
       "custom": false,
       "supports_backup": false
@@ -2510,12 +1792,8 @@
       "description": "Global Caché Integration for Unfolded Circle Remote products",
       "author": "Unfolded Circle",
       "repository": "https://github.com/unfoldedcircle/integration-globalcache",
-      "categories": [
-        "remote"
-      ],
-      "features": [
-        "remote"
-      ],
+      "categories": ["remote"],
+      "features": ["remote"],
       "official": true,
       "custom": false,
       "supports_backup": false
@@ -2852,3 +2130,4 @@
     }
   ]
 }
+
